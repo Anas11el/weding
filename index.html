@@ -85,7 +85,6 @@
       height: 100dvh;
     }
 
-    /* Subtle Paper & Linen Grain Overlay */
     .paper-texture {
       position: fixed;
       inset: 0;
@@ -160,7 +159,6 @@
       transform-style: preserve-3d;
     }
 
-    /* Inner Rising Invitation Card */
     .envelope-card {
       position: absolute;
       left: 6%;
@@ -209,7 +207,6 @@
       margin-top: 0.25rem;
     }
 
-    /* Envelope Front Pocket Flaps (Left, Right, Bottom) */
     .envelope-pocket {
       position: absolute;
       inset: 0;
@@ -231,12 +228,11 @@
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(0deg, #fffaf7 0%, #f5dde0 100%);
+      background: linear-gradient(0deg, #fffaf7 0%, #f5dde0 52%, transparent 53%);
       clip-path: polygon(0 100%, 50% 48%, 100% 100%);
-      filter: drop-shadow(0 -2px 4px rgba(185, 138, 78, 0.22));
+      border-top: 1px solid rgba(185, 138, 78, 0.5);
     }
 
-    /* Realistic 3D Top Flap */
     .envelope-flap {
       position: absolute;
       top: 0;
@@ -267,51 +263,10 @@
       position: absolute;
       inset: 0;
       clip-path: polygon(0 0, 100% 0, 50% 100%);
-      background: linear-gradient(180deg, rgba(185, 138, 78, 0.12) 0%, transparent 75%);
-    }
-
-    .envelope-pocket::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(0deg, #fffaf7 0%, #f5dde0 52%, transparent 53%);
-      clip-path: polygon(0 100%, 50% 48%, 100% 100%);
-      border-top: 1px solid rgba(185, 138, 78, 0.5);
-    }
-
-    /* Realistic 3D Top Flap */
-    .envelope-flap {
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 58%;
-      z-index: 4;
-      transform-origin: top center;
-      transform: rotateX(0deg);
-      transition: transform 0.95s var(--transition-smooth) 0.15s, z-index 0.1s linear 0.5s;
-      pointer-events: none;
-    }
-
-    .envelope-flap-inner {
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(180deg, #fffbf8 0%, #f2d7dc 100%);
-      clip-path: polygon(0 0, 100% 0, 50% 100%);
-      filter: drop-shadow(0 6px 10px rgba(91, 42, 53, 0.14));
-      position: relative;
-    }
-
-    .envelope-flap-inner::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      clip-path: polygon(0 0, 100% 0, 50% 100%);
       border-top: 2px solid var(--color-gold);
       background: linear-gradient(180deg, rgba(185, 138, 78, 0.14) 0%, transparent 75%);
     }
 
-    /* Golden Embossed Wax Seal */
     .wax-seal {
       position: absolute;
       top: 52%;
@@ -349,7 +304,6 @@
       letter-spacing: 1px;
     }
 
-    /* Envelope Opening Animation States */
     .envelope-stage.is-opening .wax-seal {
       opacity: 0;
       transform: translate(-50%, -50%) scale(0.65);
@@ -443,7 +397,6 @@
       overflow: hidden;
     }
 
-    /* Corner Botanical SVG Ornaments */
     .corner-floral {
       position: absolute;
       width: clamp(115px, 24vw, 195px);
@@ -453,30 +406,11 @@
       opacity: 0.88;
     }
 
-    .corner-floral.top-right {
-      top: 6px;
-      right: 6px;
-    }
+    .corner-floral.top-right { top: 6px; right: 6px; }
+    .corner-floral.top-left { top: 6px; left: 6px; transform: scaleX(-1); }
+    .corner-floral.bottom-right { bottom: 6px; right: 6px; transform: scaleY(-1); }
+    .corner-floral.bottom-left { bottom: 6px; left: 6px; transform: scale(-1, -1); }
 
-    .corner-floral.top-left {
-      top: 6px;
-      left: 6px;
-      transform: scaleX(-1);
-    }
-
-    .corner-floral.bottom-right {
-      bottom: 6px;
-      right: 6px;
-      transform: scaleY(-1);
-    }
-
-    .corner-floral.bottom-left {
-      bottom: 6px;
-      left: 6px;
-      transform: scale(-1, -1);
-    }
-
-    /* Section Spacing & Ornamental Dividers */
     .invite-section {
       position: relative;
       z-index: 3;
@@ -525,7 +459,6 @@
       margin-bottom: 2rem;
     }
 
-    /* Architectural Arabic Pointed Arch Frame */
     .arch-frame-container {
       position: relative;
       max-width: 440px;
@@ -678,7 +611,6 @@
       }
     }
 
-    /* Countdown Grid */
     .countdown-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -807,7 +739,6 @@
       margin-bottom: 1.6rem;
     }
 
-    /* Premium Tactile Gold Button */
     .luxury-btn {
       display: inline-flex;
       align-items: center;
@@ -1050,7 +981,6 @@
       resize: vertical;
     }
 
-    /* Styled Attendance Radio Cards */
     .attendance-options {
       display: grid;
       grid-template-columns: 1fr;
@@ -1117,7 +1047,6 @@
       width: 100%;
     }
 
-    /* Success Transition State */
     .rsvp-success-state {
       display: none;
       text-align: center;
@@ -1143,10 +1072,10 @@
     }
 
     /* ==========================================================================
-       11. CLOSING SECTION & FLOATING CONTROLS
+       11. CLOSING SECTION & ELEGANT FLOATING YOUTUBE PLAYER
        ========================================================================== */
     .closing-section {
-      padding-bottom: clamp(4rem, 9vw, 6rem);
+      padding-bottom: clamp(5.5rem, 11vw, 7rem);
     }
 
     .closing-floral-bloom {
@@ -1180,20 +1109,32 @@
       box-shadow: var(--shadow-soft);
     }
 
-    /* Floating Action Buttons (Music & Back-to-Top) */
+    /* Hidden Background YouTube Player (Auto-plays when envelope opens) */
+    .yt-hidden-host {
+      position: fixed;
+      width: 2px;
+      height: 2px;
+      bottom: 0;
+      right: 0;
+      opacity: 0.01;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: -1;
+    }
+
     .floating-controls {
       position: fixed;
-      bottom: 1.25rem;
-      left: 1.25rem;
-      z-index: 60;
+      bottom: 1rem;
+      left: 1rem;
+      z-index: 65;
       display: flex;
       flex-direction: column;
-      gap: 0.75rem;
+      gap: 0.65rem;
     }
 
     .fab-btn {
-      width: 48px;
-      height: 48px;
+      width: 46px;
+      height: 46px;
       border-radius: 50%;
       background: rgba(255, 250, 247, 0.94);
       border: 1.5px solid var(--color-gold);
@@ -1203,17 +1144,8 @@
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      transition: transform 0.3s var(--transition-smooth), opacity 0.3s ease, background-color 0.3s ease;
+      transition: transform 0.3s var(--transition-smooth), opacity 0.3s ease;
       backdrop-filter: blur(6px);
-    }
-
-    .fab-btn:hover {
-      transform: translateY(-3px);
-      background: var(--color-ivory);
-    }
-
-    .fab-btn:active {
-      transform: scale(0.94);
     }
 
     .fab-top {
@@ -1226,34 +1158,6 @@
       opacity: 1;
       visibility: visible;
       transform: translateY(0);
-    }
-
-    /* Animated Equalizer Bars for Music Button */
-    .eq-bars {
-      display: flex;
-      align-items: flex-end;
-      gap: 3px;
-      height: 16px;
-    }
-
-    .eq-bar {
-      width: 3px;
-      height: 6px;
-      background: var(--color-gold-dark);
-      border-radius: 2px;
-      transition: height 0.2s ease;
-    }
-
-    .fab-music.is-playing .eq-bar:nth-child(1) {
-      animation: eqDance 0.8s ease-in-out infinite;
-    }
-
-    .fab-music.is-playing .eq-bar:nth-child(2) {
-      animation: eqDance 0.65s ease-in-out infinite 0.15s;
-    }
-
-    .fab-music.is-playing .eq-bar:nth-child(3) {
-      animation: eqDance 0.9s ease-in-out infinite 0.3s;
     }
 
     /* ==========================================================================
@@ -1285,17 +1189,11 @@
       50% { transform: rotate(2.5deg) scale(1.03); }
     }
 
-    @keyframes eqDance {
-      0%, 100% { height: 5px; }
-      50% { height: 16px; }
-    }
-
     @keyframes fadeScaleIn {
       from { opacity: 0; transform: scale(0.95); }
       to { opacity: 1; transform: scale(1); }
     }
 
-    /* Accessibility: Respect Reduced Motion */
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation-duration: 0.01ms !important;
@@ -1311,14 +1209,8 @@
 </head>
 <body class="envelope-locked">
 
-  <!-- Subtle Linen & Paper Texture Overlay -->
   <div class="paper-texture" aria-hidden="true"></div>
-
-  <!-- Ambient Rose Petals & Golden Dust Canvas -->
   <canvas id="ambient-canvas" aria-hidden="true"></canvas>
-
-  <!-- Hidden Audio Element (Fallback Web Audio Synthesizer activates automatically if musicSrc is empty or unavailable) -->
-  <audio id="wedding-audio" loop preload="none"></audio>
 
   <!-- ========================================================================
        CINEMATIC 3D ENVELOPE INTRODUCTION
@@ -1328,22 +1220,18 @@
 
     <div class="envelope-stage" id="envelope-stage" tabindex="0" role="button" aria-label="المس لفتح الدعوة">
       <div class="envelope-body">
-        <!-- Rising Inner Invitation Card -->
         <div class="envelope-card">
           <span class="envelope-card-bismillah" id="env-bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ</span>
           <div class="envelope-card-names" id="env-names">سليمة &amp; إلياس</div>
           <span class="envelope-card-date" id="env-date">19-08-2027 هجرية</span>
         </div>
 
-        <!-- Front Pocket -->
         <div class="envelope-pocket"></div>
 
-        <!-- Top 3D Animated Flap -->
         <div class="envelope-flap">
           <div class="envelope-flap-inner"></div>
         </div>
 
-        <!-- Golden Embossed Wax Seal -->
         <div class="wax-seal">
           <span class="wax-seal-monogram" id="env-monogram">س &amp; إ</span>
         </div>
@@ -1372,20 +1260,12 @@
         <circle cx="132" cy="40" r="6" fill="#d98a9b" opacity="0.55"/>
         <circle cx="88" cy="76" r="11" fill="#fffaf7" stroke="#d98a9b" stroke-width="1.2"/>
         <circle cx="88" cy="76" r="4.5" fill="#b98a4e" opacity="0.7"/>
-        <path d="M108 55C102 42 112 30 122 36C116 46 112 50 108 55Z" fill="#b98a4e" opacity="0.35"/>
-        <path d="M68 102C55 96 52 82 64 80C68 90 68 96 68 102Z" fill="#b98a4e" opacity="0.35"/>
-        <path d="M156 26C165 18 178 22 174 33C165 31 160 29 156 26Z" fill="#d98a9b" opacity="0.45"/>
       </svg>
 
       <svg class="corner-floral top-left" viewBox="0 0 200 200" fill="none" aria-hidden="true">
         <path d="M12 180C18 110 65 45 178 16" stroke="#b98a4e" stroke-width="1.3" stroke-linecap="round"/>
-        <path d="M35 155C55 120 92 85 152 62" stroke="#d98a9b" stroke-width="1" stroke-dasharray="2 3"/>
         <circle cx="132" cy="40" r="14" fill="#fbeff0" stroke="#b98a4e" stroke-width="1.2"/>
-        <circle cx="132" cy="40" r="6" fill="#d98a9b" opacity="0.55"/>
         <circle cx="88" cy="76" r="11" fill="#fffaf7" stroke="#d98a9b" stroke-width="1.2"/>
-        <circle cx="88" cy="76" r="4.5" fill="#b98a4e" opacity="0.7"/>
-        <path d="M108 55C102 42 112 30 122 36C116 46 112 50 108 55Z" fill="#b98a4e" opacity="0.35"/>
-        <path d="M68 102C55 96 52 82 64 80C68 90 68 96 68 102Z" fill="#b98a4e" opacity="0.35"/>
       </svg>
 
       <svg class="corner-floral bottom-right" viewBox="0 0 200 200" fill="none" aria-hidden="true">
@@ -1400,14 +1280,11 @@
         <circle cx="88" cy="76" r="10" fill="#fffaf7" stroke="#d98a9b" stroke-width="1.2"/>
       </svg>
 
-      <!-- ====================================================================
-           1. HERO SECTION
-           ==================================================================== -->
+      <!-- 1. HERO SECTION -->
       <header class="invite-section hero-section reveal-on-scroll">
         <p class="bismillah-text" id="hero-bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ</p>
         <p class="hero-subtitle" id="hero-subtitle">يتشرفان بدعوتكم لحضور حفل زفافهما</p>
 
-        <!-- Architectural Arabic Arch Frame -->
         <div class="arch-frame-container">
           <div class="arch-crest" aria-hidden="true">
             <svg width="28" height="20" viewBox="0 0 28 20" fill="none">
@@ -1426,8 +1303,6 @@
               <path d="M10 14H62M98 14H150" stroke="#b98a4e" stroke-width="1" stroke-linecap="round"/>
               <circle cx="80" cy="14" r="7" fill="#fbeff0" stroke="#b98a4e" stroke-width="1.2"/>
               <circle cx="80" cy="14" r="3" fill="#d98a9b"/>
-              <circle cx="67" cy="14" r="2.5" fill="#b98a4e"/>
-              <circle cx="93" cy="14" r="2.5" fill="#b98a4e"/>
             </svg>
           </div>
         </div>
@@ -1435,16 +1310,13 @@
         <p class="hero-quote" id="hero-quote">“بوجودكم تكتمل فرحتنا، وبمشاركتكم تصبح لحظاتنا أجمل.”</p>
       </header>
 
-      <!-- Ornamental Separator -->
       <div class="ornamental-divider" aria-hidden="true">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
           <path d="M12 3L14.5 9.5L21 12L14.5 14.5L12 21L9.5 14.5L3 12L9.5 9.5L12 3Z" stroke="#b98a4e" stroke-width="1.2" fill="#fbeff0"/>
         </svg>
       </div>
 
-      <!-- ====================================================================
-           2. SAVE THE DATE & LIVE COUNTDOWN
-           ==================================================================== -->
+      <!-- 2. SAVE THE DATE & LIVE COUNTDOWN -->
       <section class="invite-section reveal-on-scroll" aria-labelledby="date-heading">
         <span class="section-eyebrow">احفظوا التاريخ</span>
         <h2 class="section-title" id="date-heading">موعد لقائنا السعيد</h2>
@@ -1466,7 +1338,6 @@
           </div>
         </div>
 
-        <!-- Live Animated Countdown -->
         <div class="countdown-grid" id="countdown-grid" role="timer" aria-live="off">
           <div class="countdown-card">
             <span class="countdown-number" id="cd-days">00</span>
@@ -1489,7 +1360,6 @@
         <div class="celebration-banner" id="celebration-banner"></div>
       </section>
 
-      <!-- Ornamental Separator -->
       <div class="ornamental-divider" aria-hidden="true">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
           <circle cx="12" cy="12" r="5" stroke="#b98a4e" stroke-width="1.2" fill="#fbeff0"/>
@@ -1497,15 +1367,12 @@
         </svg>
       </div>
 
-      <!-- ====================================================================
-           3. VENUE SECTION
-           ==================================================================== -->
+      <!-- 3. VENUE SECTION -->
       <section class="invite-section reveal-on-scroll" aria-labelledby="venue-heading">
         <span class="section-eyebrow">مكان الحفل</span>
         <h2 class="section-title" id="venue-heading">تشريفكم يسعدنا في</h2>
 
         <div class="venue-card">
-          <!-- Decorative Luxury Map Illustration -->
           <svg class="venue-map-illustration" viewBox="0 0 420 140" fill="none" aria-hidden="true">
             <rect width="420" height="140" fill="#fdf6f2"/>
             <path d="M-10 35 Q 110 15, 210 55 T 430 40" stroke="#e9d3c3" stroke-width="6" fill="none"/>
@@ -1537,26 +1404,20 @@
         </div>
       </section>
 
-      <!-- Ornamental Separator -->
       <div class="ornamental-divider" aria-hidden="true">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
           <path d="M12 3L14.5 9.5L21 12L14.5 14.5L12 21L9.5 14.5L3 12L9.5 9.5L12 3Z" stroke="#b98a4e" stroke-width="1.2" fill="#fbeff0"/>
         </svg>
       </div>
 
-      <!-- ====================================================================
-           4. WEDDING PROGRAM TIMELINE
-           ==================================================================== -->
+      <!-- 4. WEDDING PROGRAM TIMELINE -->
       <section class="invite-section reveal-on-scroll" aria-labelledby="program-heading">
         <span class="section-eyebrow">فقرات الأمسية</span>
         <h2 class="section-title" id="program-heading">برنامج حفل الزفاف</h2>
 
-        <div class="timeline-container" id="schedule-timeline">
-          <!-- Populated dynamically from CONFIG.schedule -->
-        </div>
+        <div class="timeline-container" id="schedule-timeline"></div>
       </section>
 
-      <!-- Ornamental Separator -->
       <div class="ornamental-divider" aria-hidden="true">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
           <circle cx="12" cy="12" r="5" stroke="#b98a4e" stroke-width="1.2" fill="#fbeff0"/>
@@ -1564,9 +1425,7 @@
         </svg>
       </div>
 
-      <!-- ====================================================================
-           5. INTERACTIVE RSVP SECTION
-           ==================================================================== -->
+      <!-- 5. INTERACTIVE RSVP SECTION -->
       <section class="invite-section reveal-on-scroll" aria-labelledby="rsvp-heading">
         <span class="section-eyebrow">تأكيد الحضور</span>
         <h2 class="section-title" id="rsvp-heading">يسعدنا تأكيد تشريفكم</h2>
@@ -1575,7 +1434,6 @@
           <p class="rsvp-intro">يرجى تعبئة البيانات التالية لإرسال تأكيد حضوركم مباشرة عبر واتساب</p>
 
           <form id="rsvp-form" novalidate>
-            <!-- Full Name -->
             <div class="form-group">
               <label class="form-label" for="guest-name">
                 الاسم الكامل <span class="required-star">*</span>
@@ -1584,7 +1442,6 @@
               <span class="field-error" id="error-name">يرجى إدخال الاسم الكامل.</span>
             </div>
 
-            <!-- Phone Number -->
             <div class="form-group">
               <label class="form-label" for="guest-phone">
                 رقم الهاتف <span class="required-star">*</span>
@@ -1593,7 +1450,6 @@
               <span class="field-error" id="error-phone">يرجى إدخال رقم هاتف صحيح.</span>
             </div>
 
-            <!-- Attendance Choice -->
             <div class="form-group">
               <span class="form-label">
                 هل ستتمكن من الحضور؟ <span class="required-star">*</span>
@@ -1610,7 +1466,6 @@
               </div>
             </div>
 
-            <!-- Number of Guests -->
             <div class="form-group" id="guests-count-group">
               <label class="form-label" for="guests-count">
                 عدد الأشخاص <span class="required-star">*</span>
@@ -1625,7 +1480,6 @@
               </select>
             </div>
 
-            <!-- Optional Message -->
             <div class="form-group">
               <label class="form-label" for="guest-message">
                 رسالة اختيارية للعروسين
@@ -1643,7 +1497,6 @@
             </div>
           </form>
 
-          <!-- Elegant Success Transition View -->
           <div class="rsvp-success-state" id="rsvp-success-state" role="status" aria-live="polite">
             <div class="success-check-circle" aria-hidden="true">
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
@@ -1659,11 +1512,8 @@
         </div>
       </section>
 
-      <!-- ====================================================================
-           6. CLOSING SECTION
-           ==================================================================== -->
+      <!-- 6. CLOSING SECTION -->
       <footer class="invite-section closing-section reveal-on-scroll">
-        <!-- Animated Floral Bloom Illustration -->
         <svg class="closing-floral-bloom" viewBox="0 0 100 100" fill="none" aria-hidden="true">
           <circle cx="50" cy="50" r="42" stroke="#b98a4e" stroke-width="0.9" stroke-dasharray="3 3"/>
           <path d="M50 18C56 32 68 38 82 50C68 62 56 68 50 82C44 68 32 62 18 50C32 38 44 32 50 18Z" fill="#fbeff0" stroke="#d98a9b" stroke-width="1.2"/>
@@ -1679,18 +1529,13 @@
     </div>
   </main>
 
-  <!-- ========================================================================
-       FLOATING CONTROLS (MUSIC TOGGLE & SCROLL TO TOP)
-       ======================================================================== -->
-  <div class="floating-controls">
-    <button type="button" class="fab-btn fab-music" id="music-toggle-btn" aria-label="تشغيل أو إيقاف الموسيقى" title="الموسيقى">
-      <div class="eq-bars" aria-hidden="true">
-        <span class="eq-bar"></span>
-        <span class="eq-bar"></span>
-        <span class="eq-bar"></span>
-      </div>
-    </button>
+  <!-- HIDDEN BACKGROUND YOUTUBE PLAYER (NO BUTTON ON SCREEN) -->
+  <div class="yt-hidden-host" aria-hidden="true">
+    <div id="yt-player"></div>
+  </div>
 
+  <!-- SCROLL TO TOP BUTTON -->
+  <div class="floating-controls">
     <button type="button" class="fab-btn fab-top" id="scroll-top-btn" aria-label="العودة إلى الأعلى" title="العودة إلى الأعلى">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <polyline points="18 15 12 9 6 15"/>
@@ -1702,36 +1547,25 @@
        APPLICATION CONFIGURATION & LOGIC
        ======================================================================== -->
   <script>
-    /**
-     * ========================================================================
-     * CENTRALIZED WEDDING CONFIGURATION OBJECT
-     * Edit any field below to automatically update the entire invitation.
-     * ========================================================================
-     */
     const CONFIG = {
       groomName: "سليمة",
       brideName: "إلياس",
       monogram: "س & إ",
 
-      // ISO date aligned with 19-08-2027 Hijri (19 Sha'ban 1449 AH ≈ Feb 12, 2028)
       weddingDateISO: "2028-02-12T19:00:00",
       dayName: "هجرية",
       dateDisplay: "19-08-2027 هجرية",
       timeDisplay: "7:00 مساءً",
 
-      // Venue & Map (Oued Laou, Tetouan Province)
       venueName: "وادي لاو",
       city: "إقليم تطوان",
       googleMapsUrl: "https://maps.google.com/?q=35.4444,-5.0956",
 
-      // WhatsApp RSVP number (country code + digits without + or spaces)
       whatsappNumber: "212655027672",
 
-      // Optional MP3/OGG audio URL. If left empty or blocked, a soothing
-      // Web Audio API romantic harp/piano melody plays automatically.
-      musicSrc: "",
+      // Your exact YouTube song (https://youtu.be/kM7djYNuyj0)
+      youtubeVideoId: "kM7djYNuyj0",
 
-      // Customizable Arabic Texts
       bismillah: "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ",
       heroSubtitle: "يتشرفان بدعوتكم لحضور حفل زفافهما",
       heroQuote: "“بوجودكم تكتمل فرحتنا، وبمشاركتكم تصبح لحظاتنا أجمل.”",
@@ -1739,7 +1573,6 @@
       closingMessage: "“حضوركم هو أجمل هدية لنا”",
       celebratedMessage: "اليوم نحتفل معاً بأجمل ليالي العمر! بارك الله لهما وبارك عليهما وجمع بينهما في خير.",
 
-      // Wedding Program Schedule
       schedule: [
         {
           time: "7:00 مساءً",
@@ -1768,13 +1601,9 @@
       ]
     };
 
-    /* ========================================================================
-       1. POPULATE DOM FROM CONFIG
-       ======================================================================== */
     function hydrateFromConfig() {
       const coupleFull = `${CONFIG.groomName} & ${CONFIG.brideName}`;
 
-      // Metadata & Title
       document.getElementById("page-title").textContent = `دعوة زفاف ${coupleFull} | ${CONFIG.dateDisplay}`;
       document.getElementById("meta-description").setAttribute(
         "content",
@@ -1786,37 +1615,31 @@
         `${CONFIG.heroQuote} — ${CONFIG.dayName} ${CONFIG.dateDisplay}`
       );
 
-      // Envelope
       document.getElementById("env-bismillah").textContent = CONFIG.bismillah;
       document.getElementById("env-names").textContent = coupleFull;
       document.getElementById("env-date").textContent = CONFIG.dateDisplay;
       document.getElementById("env-monogram").textContent = CONFIG.monogram;
       document.getElementById("env-prompt-text").textContent = CONFIG.envelopePrompt;
 
-      // Hero
       document.getElementById("hero-bismillah").textContent = CONFIG.bismillah;
       document.getElementById("hero-subtitle").textContent = CONFIG.heroSubtitle;
       document.getElementById("groom-name").textContent = CONFIG.groomName;
       document.getElementById("bride-name").textContent = CONFIG.brideName;
       document.getElementById("hero-quote").textContent = CONFIG.heroQuote;
 
-      // Save The Date
       document.getElementById("display-day").textContent = CONFIG.dayName;
       document.getElementById("display-date").textContent = CONFIG.dateDisplay;
       document.getElementById("display-time").textContent = `الساعة ${CONFIG.timeDisplay}`;
       document.getElementById("celebration-banner").textContent = CONFIG.celebratedMessage;
 
-      // Venue
       document.getElementById("venue-name").textContent = CONFIG.venueName;
       document.getElementById("venue-city").textContent = CONFIG.city;
       document.getElementById("venue-map-btn").href = CONFIG.googleMapsUrl;
 
-      // Closing
       document.getElementById("closing-message").textContent = CONFIG.closingMessage;
       document.getElementById("closing-couple-line").textContent = coupleFull;
       document.getElementById("closing-monogram").textContent = CONFIG.monogram;
 
-      // Schedule Timeline
       renderSchedule();
     }
 
@@ -1849,116 +1672,76 @@
     }
 
     /* ========================================================================
-       2. ROMANTIC BACKGROUND AUDIO MANAGER (HTML5 AUDIO + WEB AUDIO FALLBACK)
+       YOUTUBE PLAYER CONTROLLER (HIDDEN AUTOPLAY ON ENVELOPE TAP)
        ======================================================================== */
-    class WeddingAudioController {
+    class YouTubeWeddingAudio {
       constructor() {
-        this.audioEl = document.getElementById("wedding-audio");
-        this.toggleBtn = document.getElementById("music-toggle-btn");
-        this.isPlaying = false;
-        this.useSynthFallback = !CONFIG.musicSrc;
-        this.audioCtx = null;
-        this.synthTimer = null;
+        this.player = null;
+        this.ready = false;
+        this.shouldPlay = false;
+        this.loadYouTubeAPI();
+      }
 
-        if (CONFIG.musicSrc) {
-          this.audioEl.src = CONFIG.musicSrc;
-          this.audioEl.addEventListener("error", () => {
-            this.useSynthFallback = true;
+      loadYouTubeAPI() {
+        window.onYouTubeIframeAPIReady = () => {
+          this.player = new YT.Player("yt-player", {
+            height: "200",
+            width: "200",
+            videoId: CONFIG.youtubeVideoId,
+            playerVars: {
+              autoplay: 0,
+              controls: 0,
+              loop: 1,
+              playlist: CONFIG.youtubeVideoId,
+              playsinline: 1,
+              rel: 0,
+              origin: window.location.origin
+            },
+            events: {
+              onReady: () => {
+                this.ready = true;
+                this.player.setVolume(100);
+                // Pre-initialize muted so iOS/Android unlocks audio immediately on envelope tap
+                this.player.mute();
+                this.player.playVideo();
+                setTimeout(() => {
+                  if (!this.shouldPlay && this.player && typeof this.player.pauseVideo === "function") {
+                    this.player.pauseVideo();
+                    this.player.unMute();
+                  } else if (this.shouldPlay) {
+                    this.player.unMute();
+                    this.player.setVolume(100);
+                    this.player.playVideo();
+                  }
+                }, 450);
+              },
+              onStateChange: (e) => {
+                if (e.data === YT.PlayerState.ENDED) {
+                  this.player.seekTo(0);
+                  this.player.playVideo();
+                }
+              }
+            }
           });
-        }
+        };
 
-        this.toggleBtn.addEventListener("click", () => this.toggle());
+        const tag = document.createElement("script");
+        tag.src = "https://www.youtube.com/iframe_api";
+        document.head.appendChild(tag);
       }
 
-      start() {
-        if (this.isPlaying) return;
-        this.isPlaying = true;
-        this.toggleBtn.classList.add("is-playing");
-
-        if (!this.useSynthFallback && this.audioEl.src) {
-          this.audioEl.play().catch(() => {
-            this.useSynthFallback = true;
-            this.startGentleSynth();
-          });
-        } else {
-          this.startGentleSynth();
-        }
-      }
-
-      stop() {
-        this.isPlaying = false;
-        this.toggleBtn.classList.remove("is-playing");
-        if (this.audioEl && !this.audioEl.paused) {
-          this.audioEl.pause();
-        }
-        if (this.synthTimer) {
-          clearInterval(this.synthTimer);
-          this.synthTimer = null;
-        }
-      }
-
-      toggle() {
-        if (this.isPlaying) {
-          this.stop();
-        } else {
-          this.start();
-        }
-      }
-
-      startGentleSynth() {
-        try {
-          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-          if (!AudioContextClass) return;
-          if (!this.audioCtx) {
-            this.audioCtx = new AudioContextClass();
-          }
-          if (this.audioCtx.state === "suspended") {
-            this.audioCtx.resume();
-          }
-
-          // Romantic arpeggiated harp/piano notes (Fmaj7 -> Dm7 -> Bbmaj7 -> Csus4)
-          const progression = [
-            [349.23, 440.00, 523.25, 659.25],
-            [293.66, 349.23, 440.00, 523.25],
-            [233.08, 349.23, 440.00, 587.33],
-            [261.63, 349.23, 392.00, 523.25]
-          ];
-          let step = 0;
-
-          const playPluck = () => {
-            if (!this.isPlaying || !this.audioCtx) return;
-            const chord = progression[Math.floor(step / 4) % progression.length];
-            const freq = chord[step % chord.length];
-            step++;
-
-            const now = this.audioCtx.currentTime;
-            const osc = this.audioCtx.createOscillator();
-            const gain = this.audioCtx.createGain();
-
-            osc.type = "sine";
-            osc.frequency.setValueAtTime(freq, now);
-
-            gain.gain.setValueAtTime(0.0001, now);
-            gain.gain.exponentialRampToValueAtTime(0.035, now + 0.08);
-            gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.1);
-
-            osc.connect(gain);
-            gain.connect(this.audioCtx.destination);
-
-            osc.start(now);
-            osc.stop(now + 2.2);
-          };
-
-          playPluck();
-          this.synthTimer = setInterval(playPluck, 750);
-        } catch (e) {
-          // Fail silently if audio context is restricted
+      play() {
+        this.shouldPlay = true;
+        if (this.ready && this.player && typeof this.player.playVideo === "function") {
+          this.player.unMute();
+          this.player.setVolume(100);
+          this.player.playVideo();
         }
       }
     }
 
     /* ========================================================================
-       3. FALLING ROSE PETALS & GOLDEN DUST PARTICLES (CANVAS)
+       AMBIENT PETAL SYSTEM
        ======================================================================== */
     class AmbientPetalSystem {
       constructor() {
@@ -1984,12 +1767,8 @@
         const petalCount = Math.min(24, Math.floor(this.width / 32));
         const goldCount = Math.min(28, Math.floor(this.width / 28));
 
-        for (let i = 0; i < petalCount; i++) {
-          this.particles.push(this.createPetal(true));
-        }
-        for (let i = 0; i < goldCount; i++) {
-          this.particles.push(this.createGoldDust(true));
-        }
+        for (let i = 0; i < petalCount; i++) this.particles.push(this.createPetal(true));
+        for (let i = 0; i < goldCount; i++) this.particles.push(this.createGoldDust(true));
 
         this.animate();
       }
@@ -2048,9 +1827,7 @@
             this.ctx.fill();
             this.ctx.restore();
 
-            if (p.y > this.height + 25) {
-              this.particles[i] = this.createPetal(false);
-            }
+            if (p.y > this.height + 25) this.particles[i] = this.createPetal(false);
           } else {
             p.y += p.speedY;
             const currentAlpha = p.alpha * (0.65 + 0.35 * Math.sin(p.phase));
@@ -2059,9 +1836,7 @@
             this.ctx.fillStyle = `rgba(185, 138, 78, ${currentAlpha.toFixed(2)})`;
             this.ctx.fill();
 
-            if (p.y > this.height + 15) {
-              this.particles[i] = this.createGoldDust(false);
-            }
+            if (p.y > this.height + 15) this.particles[i] = this.createGoldDust(false);
           }
         }
 
@@ -2070,7 +1845,7 @@
     }
 
     /* ========================================================================
-       4. LIVE COUNTDOWN TIMER
+       LIVE COUNTDOWN TIMER
        ======================================================================== */
     function initCountdown() {
       const targetTime = new Date(CONFIG.weddingDateISO).getTime();
@@ -2081,30 +1856,21 @@
       const gridEl = document.getElementById("countdown-grid");
       const bannerEl = document.getElementById("celebration-banner");
 
-      function pad(num) {
-        return String(num).padStart(2, "0");
-      }
+      function pad(num) { return String(num).padStart(2, "0"); }
 
       function updateTick() {
-        const now = Date.now();
-        const diff = targetTime - now;
-
+        const diff = targetTime - Date.now();
         if (isNaN(targetTime) || diff <= 0) {
           gridEl.style.display = "none";
           bannerEl.classList.add("is-visible");
           return;
         }
 
-        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-        const minutes = Math.floor((diff / (1000 * 60)) % 60);
-        const seconds = Math.floor((diff / 1000) % 60);
+        daysEl.textContent = pad(Math.floor(diff / (1000 * 60 * 60 * 24)));
+        hoursEl.textContent = pad(Math.floor((diff / (1000 * 60 * 60)) % 24));
+        minutesEl.textContent = pad(Math.floor((diff / (1000 * 60)) % 60));
 
-        daysEl.textContent = pad(days);
-        hoursEl.textContent = pad(hours);
-        minutesEl.textContent = pad(minutes);
-
-        const secStr = pad(seconds);
+        const secStr = pad(Math.floor((diff / 1000) % 60));
         if (secondsEl.textContent !== secStr) {
           secondsEl.textContent = secStr;
           secondsEl.classList.add("tick");
@@ -2117,7 +1883,7 @@
     }
 
     /* ========================================================================
-       5. RSVP FORM VALIDATION & WHATSAPP MESSAGE GENERATOR
+       RSVP FORM VALIDATION & WHATSAPP MESSAGE GENERATOR
        ======================================================================== */
     function initRsvpForm() {
       const form = document.getElementById("rsvp-form");
@@ -2131,9 +1897,7 @@
       const successState = document.getElementById("rsvp-success-state");
       const manualWaLink = document.getElementById("manual-wa-link");
 
-      // Toggle guests count visibility when declining
-      const attendanceRadios = form.querySelectorAll('input[name="attendance"]');
-      attendanceRadios.forEach((radio) => {
+      form.querySelectorAll('input[name="attendance"]').forEach((radio) => {
         radio.addEventListener("change", () => {
           const isDeclining = radio.value.includes("أعتذر") && radio.checked;
           guestsGroup.style.display = isDeclining ? "none" : "block";
@@ -2161,8 +1925,7 @@
           nameError.classList.remove("is-visible");
         }
 
-        const cleanPhoneDigits = phone.replace(/[^\d+]/g, "");
-        if (cleanPhoneDigits.length < 8) {
+        if (phone.replace(/[^\d+]/g, "").length < 8) {
           phoneInput.classList.add("has-error");
           phoneError.classList.add("is-visible");
           isValid = false;
@@ -2173,7 +1936,6 @@
 
         if (!isValid) return;
 
-        // Build personalized Arabic WhatsApp message
         const lines = [
           `السلام عليكم،`,
           `تأكيد حضور حفل زفاف *${CONFIG.groomName} & ${CONFIG.brideName}* 💍✨`,
@@ -2183,16 +1945,11 @@
           `• *حالة الحضور:* ${attendance}`
         ];
 
-        if (isAttending) {
-          lines.push(`• *عدد الأشخاص:* ${guestsCount}`);
-        }
-        if (notes) {
-          lines.push(`• *رسالة للعروسين:* ${notes}`);
-        }
+        if (isAttending) lines.push(`• *عدد الأشخاص:* ${guestsCount}`);
+        if (notes) lines.push(`• *رسالة للعروسين:* ${notes}`);
 
         const encodedText = encodeURIComponent(lines.join("\n"));
-        const cleanWaNumber = CONFIG.whatsappNumber.replace(/\D/g, "");
-        const whatsappUrl = `https://wa.me/${cleanWaNumber}?text=${encodedText}`;
+        const whatsappUrl = `https://wa.me/${CONFIG.whatsappNumber.replace(/\D/g, "")}?text=${encodedText}`;
 
         manualWaLink.href = whatsappUrl;
         form.style.display = "none";
@@ -2205,14 +1962,14 @@
     }
 
     /* ========================================================================
-       6. INITIALIZATION & CINEMATIC ENVELOPE INTERACTION
+       INITIALIZATION & ENVELOPE TRIGGER
        ======================================================================== */
     document.addEventListener("DOMContentLoaded", () => {
       hydrateFromConfig();
       initCountdown();
       initRsvpForm();
 
-      const audioController = new WeddingAudioController();
+      const ytAudio = new YouTubeWeddingAudio();
       const petalSystem = new AmbientPetalSystem();
 
       const overlay = document.getElementById("envelope-overlay");
@@ -2225,10 +1982,9 @@
         hasOpened = true;
 
         stage.classList.add("is-opening");
-        audioController.start();
+        ytAudio.play();
         petalSystem.start();
 
-        // Smooth transition into the main invitation website
         setTimeout(() => {
           overlay.classList.add("is-hidden");
           document.body.classList.remove("envelope-locked");
@@ -2245,7 +2001,6 @@
         }
       });
 
-      // Scroll-triggered fade-in animations via IntersectionObserver
       const revealEls = document.querySelectorAll(".reveal-on-scroll");
       const observer = new IntersectionObserver(
         (entries) => {
@@ -2270,16 +2025,12 @@
         });
       }
 
-      // Floating Scroll-to-Top Button
       const topBtn = document.getElementById("scroll-top-btn");
       window.addEventListener(
         "scroll",
         () => {
-          if (window.scrollY > 360) {
-            topBtn.classList.add("is-visible");
-          } else {
-            topBtn.classList.remove("is-visible");
-          }
+          if (window.scrollY > 360) topBtn.classList.add("is-visible");
+          else topBtn.classList.remove("is-visible");
         },
         { passive: true }
       );
